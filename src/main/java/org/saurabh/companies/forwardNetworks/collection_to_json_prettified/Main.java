@@ -1,7 +1,6 @@
-package org.saurabh.forwardNetworks.collection_to_json_prettified;
+package org.saurabh.companies.forwardNetworks.collection_to_json_prettified;
 
 import java.util.*;
-import java.util.stream.*;
 
 
 public final class Main {

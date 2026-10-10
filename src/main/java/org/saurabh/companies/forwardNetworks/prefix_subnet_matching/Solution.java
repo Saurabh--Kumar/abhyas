@@ -1,4 +1,4 @@
-package org.saurabh.forwardNetworks.prefix_subnet_matching;
+package org.saurabh.companies.forwardNetworks.prefix_subnet_matching;
 
 import java.util.ArrayList;
 import java.util.HashMap;

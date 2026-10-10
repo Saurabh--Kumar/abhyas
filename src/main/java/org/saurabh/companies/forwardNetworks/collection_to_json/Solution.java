@@ -1,4 +1,4 @@
-package org.saurabh.forwardNetworks.collection_to_json;
+package org.saurabh.companies.forwardNetworks.collection_to_json;
 
 import java.util.*;
 
