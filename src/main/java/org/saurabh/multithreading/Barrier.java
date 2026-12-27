@@ -3,12 +3,15 @@ package org.saurabh.multithreading;
 import java.util.concurrent.BrokenBarrierException;
 
 public class Barrier {
-    private volatile int count;
+    private int count;
     private final int maxThreads;
     private Object lock = new Object();
     private boolean broken = false;
 
     public Barrier(int n){
+        if(n <= 0){
+            throw new IllegalArgumentException("N should be positive");
+        }
         count = 0;
         maxThreads = n;
     }
